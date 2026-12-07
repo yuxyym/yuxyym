@@ -1,1 +1,1 @@
-![ ](https://github-readme-stats.vercel.app/api/top-langs/?username=yuxyym&layout=compact&theme=tokyonight)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=anuraghazra&rank_icon=percentile&show_icons=true&include_all_commits=true&disable_animations=true&theme=transparent)](https://github-stats-extended.vercel.app/api?username=anuraghazra&rank_icon=percentile&show_icons=true&include_all_commits=true&disable_animations=true&theme=transparent)
